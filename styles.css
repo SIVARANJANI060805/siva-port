@@ -1,0 +1,37 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: sans-serif; color: #333; line-height: 1.6; }
+.hero {
+  background: #f4f4f4;
+  padding: 40px 20px;
+  text-align: center;
+}
+.hero .profile-pic {
+  width: 120px; height: 120px;
+  background: #0b9edc; border-radius: 50%;
+  margin: 0 auto 20px;
+}
+section {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.skills ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+.projects .project-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f4f4f4;
+}
+@media(min-width: 600px) {
+  .projects .project-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
